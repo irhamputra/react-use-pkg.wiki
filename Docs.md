@@ -5,7 +5,7 @@
 * [useZipCode](https://github.com/irhamputra/react-use-pkg/wiki/Docs#useformatmoney)
 
 #### useFormatMoney
-```
+```jsx
 import { useFormatMoney } from 'react-use-pkg';
 
 const Component = () => {
