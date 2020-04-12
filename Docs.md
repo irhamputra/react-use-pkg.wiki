@@ -1,10 +1,8 @@
 # Documentation
 
 ### Content
-* useFormatMoney
-
-
-
+* [useFormatMoney](https://github.com/irhamputra/react-use-pkg/wiki/Docs#useformatmoney)
+* [useZipCode](https://github.com/irhamputra/react-use-pkg/wiki/Docs#useformatmoney)
 
 #### useFormatMoney
 ```
