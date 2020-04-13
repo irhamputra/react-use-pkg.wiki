@@ -7,9 +7,8 @@
 
 ### useFormatMoney
 
-setFormat()
+setFormat(params):
 
-params:
 * `amount` type number
 * `locale` type string (Popular locale: 'id' for Indonesia, 'us' for United States, 'de' for Germany)
 * `currency` type string ('EUR', 'IDR, 'USD') 
@@ -60,12 +59,12 @@ If you have struggle with CORS already, this hooks will fix it in client
 import { useFetchWithCORS } from 'react-use-pkg';
 
 const Component = () => {
-   const {data, setURI} = useZipCode()
+   const {data, setURI} = useFetchWithCORS()
 
    return (
       <div>
-         <button onClick(() => setCodeCountry('de', 04177))>Get data</button>
-         {JSON.stringify(value, null, 2)}
+         <button onClick(() => setURI('yourTroubleURI.com'))>Get data</button>
+         {JSON.stringify(data, null, 2)}
       </div>
    )
 }
